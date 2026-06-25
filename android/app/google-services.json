@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042098011798",
+    "project_id": "chat-asel-ain1",
+    "storage_bucket": "chat-asel-ain1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042098011798:android:a0ee452894f2dac12e4cb7",
+        "android_client_info": {
+          "package_name": "com.example.chat_asel_ain1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX2GyE6kMvvfV11_qxzgzgA25bGdsjltw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
